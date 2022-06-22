@@ -9,6 +9,7 @@ In dit vak heb ik veel gespeeld en geleerd over de front-end technologieën. Ik 
 
 <br/><br/>
 ### Gebruikt in de Meesterproef
+Voor de meesterproef heb ik aan de frontend kant een API gefecht. Als de gebruiker tegen de chatbot praat, dan zet ik de spraak om in een string. Die string doe ik dan in de API call query en daarmee fetch ik de API. De data die ik dan krijg maak ik nieuwe HTML elementen mee. Dat had ik ook gemaakt bij mijn WAFS project, maar dan zonder de Web Speech API.
 ***
 <br/><br/>
 
@@ -17,7 +18,7 @@ In dit vak heb ik veel gespeeld en geleerd over de front-end technologieën. Ik 
 In dit vak heb ik veel gespeeld, geanimeerd en geëxperimenteerd met CSS. Ik heb veel nieuwe dingen geleerd zoals custom properties, pseudo elementen, keyframes etc.
 <br/><br/>
 ### Gebruikt in de Meesterproef
-***
+.***
 <br/><br/>
 
 ## Progressive Web Apps
@@ -49,5 +50,6 @@ Ik vond dit vak als een uitbreiding voor het vak Progressive Web Apps. Ik heb mi
 In dit vak heb ik geleerd om een prototype met een echt persoon 3x te testen. In dit geval had mijn test persoon een beperking, ze is doof. Ik heb een app gemaakt specifiek voor haar zodat zij met haar beperking de app net zo goed kan ervaren zoals andere mensen. Bijvoorbeeld een visuele podcast met tekst, dik gedrukte rode font als iemand schreeuwt bijvoorbeeld. Na elke test ronde had ik geleerd om de app te verbeteren hierdoor werd het gewenste eind resultaat behaald.
 <br/><br/>
 ### Gebruikt in de Meesterproef
+Ik heb geanimeerd met de chatbots. Als easter egg heb ik ervoor gezorgd dat als je op een chatbot klikt tijdens het proces om een boek te vinden dat de img src van de chatbot veranderd voor een x aantal seconden in een GIF bestand. Je ziet dan hetzelfde chatbot die aan het lachen is met een audio bestand die ook afspeelt. Je hoort en ziet de chatbot dan lachen, dat vinden de kinderen leuk dat bleek uit mijn test ronde bij de Oba. Kinderen vinden easter eggs heel leuk. Ook is gebleken dat kinderen snel door interfaces surfen, ze willen niet veel lezen en na mijn test ronde heb ik met Tristan besloten om een chatbot interface te maken met zo min mogelijk tekst. 
 ***
 <br/><br/>
