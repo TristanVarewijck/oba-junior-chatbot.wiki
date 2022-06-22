@@ -2,17 +2,17 @@
 
 De vakken die ik heb gekregen tijdens de minor heb ik allemaal gecombineerd in de Meesterproef. In dit artikel ga ik per vak vertellen wat ik geleerd heb en wat ik per vak gebruikt heb tijdens de Meesterproef.
 
-## WAFS
+## Web apps from scratch
 
 ***
 <br/><br/>
 
-## CSS to the resque
+## CSS to the Rescue
 
 ***
 <br/><br/>
 
-## PWA
+## Progressive Web Apps
 
 ***
 <br/><br/>
@@ -22,12 +22,12 @@ De vakken die ik heb gekregen tijdens de minor heb ik allemaal gecombineerd in d
 ***
 <br/><br/>
 
-## RTW
+## Real Time Web
 
 ***
 <br/><br/>
 
-## HCD
+## Human Centered Design
 
 ***
 <br/><br/>
