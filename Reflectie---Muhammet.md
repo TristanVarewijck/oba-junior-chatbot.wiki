@@ -46,7 +46,7 @@ Ik vond dit vak als een uitbreiding voor het vak Progressive Web Apps. Ik heb mi
 
 ## Human Centered Design
 ### Wat heb ik geleerd?
-gdsgfdsgfgsf
+In dit vak heb ik geleerd om een prototype met een echt persoon 3x te testen. In dit geval had mijn test persoon een beperking, ze is doof. Ik heb een app gemaakt specifiek voor haar zodat zij met haar beperking de app net zo goed kan ervaren zoals andere mensen. Bijvoorbeeld een visuele podcast met tekst, dik gedrukte rode font als iemand schreeuwt bijvoorbeeld. Na elke test ronde had ik geleerd om de app te verbeteren hierdoor werd het gewenste eind resultaat behaald.
 <br/><br/>
 ### Gebruikt in de Meesterproef
 ***
