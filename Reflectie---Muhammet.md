@@ -1,6 +1,7 @@
 # Reflectie - Muhammet
 
 De vakken die ik heb gekregen tijdens de minor heb ik allemaal gecombineerd in de Meesterproef. In dit artikel ga ik per vak vertellen wat ik geleerd heb en wat ik per vak gebruikt heb tijdens de Meesterproef.
+<br/><br/>
 
 ## Web apps from scratch
 In dit vak heb ik veel gespeeld en geleerd over de front-end technologieën. Ik heb bijvoorbeeld geleerd hoe ik een API kan fetchen en de data kan displayen. Verder heb ik geëxperimenteerd met verschillende JS technieken, zoals timeouts, classlists toggelen, modules aanmaken, hash routie etc.
