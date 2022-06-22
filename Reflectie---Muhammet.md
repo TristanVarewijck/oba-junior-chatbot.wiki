@@ -24,7 +24,7 @@ In dit vak heb ik geleerd hoe ik een app kan bouwen dat goed ondersteund moet wo
 <br/><br/>
 
 ## Real Time Web
-
+Ik vond dit vak als een uitbreiding voor het vak Progressive Web Apps. Ik heb mijn app die ik voor Progressive Web Apps had gebouwd verder uitgebreid. Ik heb geleerd om met socket.io real time interacties te maken. Ik heb bijvoorbeeld chatrooms aangemaakt met de gegevens die ik al had. Bijvoorbeeld een chatroom met de naam Bitcoin. Vervolgens als je de chatroom joint dan kan je real time chatten met andere mensen. Verder heb ik geleerd wat bijvoorbeeld datasets, een data cycle diagram is etc.
 ***
 <br/><br/>
 
