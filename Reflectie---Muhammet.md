@@ -7,7 +7,6 @@ De vakken die ik heb gekregen tijdens de minor heb ik allemaal gecombineerd in d
 ### Wat heb ik geleerd?
 In dit vak heb ik veel gespeeld en geleerd over de front-end technologieën. Ik heb bijvoorbeeld geleerd hoe ik een API kan fetchen en de data kan displayen. Verder heb ik geëxperimenteerd met verschillende JS technieken, zoals timeouts, classlists toggelen, modules aanmaken, hash routie etc.
 
-<br/><br/>
 ### Gebruikt in de Meesterproef
 Voor de meesterproef heb ik aan de frontend kant een API gefecht. Als de gebruiker tegen de chatbot praat, dan zet ik de spraak om in een string. Die string doe ik dan in de API call query en daarmee fetch ik de API. De data die ik dan krijg maak ik nieuwe HTML elementen mee. Dat had ik ook gemaakt bij mijn WAFS project, maar dan zonder de Web Speech API.
 ***
