@@ -18,7 +18,7 @@ In dit vak heb ik veel gespeeld, geanimeerd en geëxperimenteerd met CSS. Ik heb
 <br/><br/>
 ### Gebruikt in de Meesterproef
 Voor de CSS heb ik de pseude elementen gebruikt die ik geleerd heb bij het vak CSS to the Rescue. Ook heb ik keyframes tools gebruikt voor micro animaties bij de chatbot app.
-.***
+***
 <br/><br/>
 
 ## Progressive Web Apps
