@@ -36,7 +36,7 @@ De chatbot app is gemaakt in Node en Express, hierdoor wist ik hoe ik routes moe
 In dit vak heb ik geleerd hoe ik een app kan bouwen dat goed ondersteund moet worden door veel verschillende browsers en devices. De bedoeling van de app die ik gemaakt heb voor dit vak is dat de app op zo veel mogelijk browsers en devices het op zijn beste manier functioneert. Bijvoorbeeld als een browser JavaScript of een aantal CSS properties niet ondersteunt, dat de app nog steeds moet functioneren. Tijdens dit project hebben we veel aandacht aan Progressive Enhancement besteed. In dit geval heb ik eerst de app met pure HTML gebouwd op een Express server. Na dat alles functioneerde heb ik daarna CSS toegevoegd. Ik heb bijvoorbeeld geleerd om de app op verschillende browsers en devices te  testen en vervolgens een test rapport van te maken. De devices en browsers heb ik met elkaar vergeleken en heb ik de app gewijzigd zodat het overal op functioneert. Een simpele voorbeeld, bijvoorbeeld de CSS propertie background-color wordt niet op alle browsers ondersteund, maar de css propertie background: weer wel, dus dan had ik background: gebruikt als propertie. Een ander goed punt want ik geleerd heb is het <noscript> element. Als JS is uitgeschakeld dan wordt de <noscript> geactiveerd. In de <noscript> heb ik een link naar een aparte CSS file toegevoegd en daarin heb ik dan elementen een display none gegeven. Als JS was ingeschakeld was het de bedoeling dat als je op die elementen die display none hebben gekregen dat je daarop moest klikken om een interactie te ervaren.
 <br/><br/>
 ### Gebruikt in de Meesterproef
-Ik heb in de CSS properties gebruikt die ondersteund wordt door de meeste browsers, bijvoorbeeld background: ipv background-color:. Ook heb ik semantische HTML gemaakt, als CSS en JS uitgeschakeld zijn of niet werken, dan functioneert de app ook met pure HTML.
+Ik heb in de CSS properties gebruikt die ondersteund wordt door de meeste browsers, bijvoorbeeld background: ipv background-color:. Ook heb ik semantische HTML gemaakt, als CSS en JS uitgeschakeld zijn of niet werken, dan functioneert de app ook met pure HTML. Ook is er een noscript tag toegevoegd, als JS staat uitgeschakeld krijgen de libraries die we voor de carousels gebruiken een andere css propertie.
 ***
 <br/><br/>
 
@@ -45,7 +45,7 @@ Ik heb in de CSS properties gebruikt die ondersteund wordt door de meeste browse
 Ik vond dit vak als een uitbreiding voor het vak Progressive Web Apps. Ik heb mijn app die ik voor Progressive Web Apps had gebouwd verder uitgebreid. Ik heb geleerd om met socket.io real time interacties te maken. Ik heb bijvoorbeeld chatrooms aangemaakt met de gegevens die ik al had. Bijvoorbeeld een chatroom met de naam Bitcoin. Vervolgens als je de chatroom joint dan kan je real time chatten met andere mensen. Verder heb ik geleerd wat bijvoorbeeld datasets, een data cycle diagram is etc.
 <br/><br/>
 ### Gebruikt in de Meesterproef
--
+RTW is bijna niet gebruikt, omdat dit vak niet goed terug kwam in onze case.
 ***
 <br/><br/>
 
