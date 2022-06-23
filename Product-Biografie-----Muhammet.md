@@ -26,4 +26,14 @@ Bijvoorbeeld:
 ${ books }&authorization=${key}&refine=true&facet=type(${ kikker })&output=json
 ````
 ***
+
+Dit proces lieten we ook aan de opdrachtgevers zien en zij vonden dit heel goed.
 <br/><br/>
+
+
+## Week 3
+In week 3 heb ik ook veel geprogrammeerd aan de chatbot. Ik heb ervoor gezorgd dat er nieuwe HTML elementen worden aangemaakt aan de hand van de resultaten van de API call. Die worden dan in de zelfde pagina weergegeven. Na dat ik de results kon displayen heb alles weer goed na gekeken en heb ik veel dingen verbeterd. Bijvoorbeeld dat als je eerst op een knop klikt, dat je dan "Waar ben je naar opzoek hoort", en als dat geluid voorbij is dat je dan pas kan inspreken. Dat heb ik gedaan met een timeout functie. Vervolgens als de gebruiker ingesproken heeft en gestopt is met praten wordt de API call uitgevoerd. Daarna als er geen results zijn heb ik een if else statement gemaakt, dus dan hebben we een empty state en een final state. 
+
+## Week 4
+Aan het einde van week 4 zag de app er zo uit.
+<img src="https://raw.githubusercontent.com/TristanVarewijck/oba-junior-chatbot/main/public/assets/images/schermen2.png">
