@@ -18,6 +18,7 @@ Voor de meesterproef heb ik aan de frontend kant een API gefecht. Als de gebruik
 In dit vak heb ik veel gespeeld, geanimeerd en geëxperimenteerd met CSS. Ik heb veel nieuwe dingen geleerd zoals custom properties, pseudo elementen, keyframes etc.
 <br/><br/>
 ### Gebruikt in de Meesterproef
+Voor de CSS heb ik de pseude elementen gebruikt die ik geleerd heb bij het vak CSS to the Rescue. Ook heb ik keyframes tools gebruikt voor micro animaties bij de chatbot app.
 .***
 <br/><br/>
 
@@ -26,6 +27,7 @@ In dit vak heb ik veel gespeeld, geanimeerd en geëxperimenteerd met CSS. Ik heb
 In dit vak heb ik veel back-end geleerd. Ik heb een Node Express server opgezet. Ik heb mijn WAFS project omgezet in een Node Express server. Ik heb geleerd om een service worker te maken, om paginas te cachen, manifest aanmaken, performances te verbeteren etc. Het belangrijkste wat ik geleerd heb is de service worker om paginas te cachen en lijst met optimalisaties om de performances van de app te verbeteren. Want dat wist ik allemaal niet voordat ik met deze minor begon. Ik heb bijvoorbeeld de index pagina en de css file gecacht, client side JavaScript/CSS/HTML geminified, "defer" toegevoeged op minder belangijke script bestanden en externe JS bestanden, compression gebruikt etc. Ik vond dit 1 van de meest leerzame vakken.
 <br/><br/>
 ### Gebruikt in de Meesterproef
+De chatbot app is gemaakt in Node en Express, hierdoor wist ik hoe ik routes moest toevoegen bijvoorbeeld omdat ik dat bij PWA geleerd had. Met Tristan heb ik ook een service worker gemaakt, en de express server opgezet.
 ***
 <br/><br/>
 
@@ -34,6 +36,7 @@ In dit vak heb ik veel back-end geleerd. Ik heb een Node Express server opgezet.
 In dit vak heb ik geleerd hoe ik een app kan bouwen dat goed ondersteund moet worden door veel verschillende browsers en devices. De bedoeling van de app die ik gemaakt heb voor dit vak is dat de app op zo veel mogelijk browsers en devices het op zijn beste manier functioneert. Bijvoorbeeld als een browser JavaScript of een aantal CSS properties niet ondersteunt, dat de app nog steeds moet functioneren. Tijdens dit project hebben we veel aandacht aan Progressive Enhancement besteed. In dit geval heb ik eerst de app met pure HTML gebouwd op een Express server. Na dat alles functioneerde heb ik daarna CSS toegevoegd. Ik heb bijvoorbeeld geleerd om de app op verschillende browsers en devices te  testen en vervolgens een test rapport van te maken. De devices en browsers heb ik met elkaar vergeleken en heb ik de app gewijzigd zodat het overal op functioneert. Een simpele voorbeeld, bijvoorbeeld de CSS propertie background-color wordt niet op alle browsers ondersteund, maar de css propertie background: weer wel, dus dan had ik background: gebruikt als propertie. Een ander goed punt want ik geleerd heb is het <noscript> element. Als JS is uitgeschakeld dan wordt de <noscript> geactiveerd. In de <noscript> heb ik een link naar een aparte CSS file toegevoegd en daarin heb ik dan elementen een display none gegeven. Als JS was ingeschakeld was het de bedoeling dat als je op die elementen die display none hebben gekregen dat je daarop moest klikken om een interactie te ervaren.
 <br/><br/>
 ### Gebruikt in de Meesterproef
+Ik heb in de CSS properties gebruikt die ondersteund wordt door de meeste browsers, bijvoorbeeld background: ipv background-color:. Ook heb ik semantische HTML gemaakt, als CSS en JS uitgeschakeld zijn of niet werken, dan functioneert de app ook met pure HTML.
 ***
 <br/><br/>
 
@@ -42,6 +45,7 @@ In dit vak heb ik geleerd hoe ik een app kan bouwen dat goed ondersteund moet wo
 Ik vond dit vak als een uitbreiding voor het vak Progressive Web Apps. Ik heb mijn app die ik voor Progressive Web Apps had gebouwd verder uitgebreid. Ik heb geleerd om met socket.io real time interacties te maken. Ik heb bijvoorbeeld chatrooms aangemaakt met de gegevens die ik al had. Bijvoorbeeld een chatroom met de naam Bitcoin. Vervolgens als je de chatroom joint dan kan je real time chatten met andere mensen. Verder heb ik geleerd wat bijvoorbeeld datasets, een data cycle diagram is etc.
 <br/><br/>
 ### Gebruikt in de Meesterproef
+-
 ***
 <br/><br/>
 
