@@ -13,4 +13,17 @@ Dinsdag hadden we kennis gemaakt met de opdrachtgevers, Fatma & Leonnore. Het wa
 <br/><br/>
 
 ## Week 2
-In de tweede week kregen we een training van OBI4WAN. Zij hebben een chatbot engine en zij gaven ons een training om die te kunnen gebruiken voor het project. Na de training wist ik gelijk al dat we dit niet konden gebruiken. De interface van deze chatbot is niet kindvriendelijk, het is vol met tekst hierdoor moeten kinderen veel lezen en dat wilden wij absoluut niet. Ook de design van de chatbot van OBI4WAN was bijna onmogelijk om aan te passen. Dit was een tegenslag voor ons. Vervolgens hebben we met z'n alle overlegd en hebben we besloten om het niet te gebruiken en om onze eigen chatbot zelf te programmeren. We besloten om een chatbot interface met spraak, geluid en knoppen te maken. Dat vonden we veel kindvriendelijker dan een interface met veel tekst.
+In de tweede week kregen we een training van OBI4WAN. Zij hebben een chatbot engine en zij gaven ons een training om die te kunnen gebruiken voor het project. Na de training wist ik gelijk al dat we dit niet konden gebruiken. De interface van deze chatbot is niet kindvriendelijk, het is vol met tekst hierdoor moeten kinderen veel lezen en dat wilden wij absoluut niet. Ook de design van de chatbot van OBI4WAN was bijna onmogelijk om aan te passen. Dit was een tegenslag voor ons. Vervolgens hebben we met z'n alle overlegd en hebben we besloten om het niet te gebruiken en om onze eigen chatbot zelf te programmeren. We besloten om een chatbot interface met spraak, geluid en knoppen te maken. Dat vonden we veel kindvriendelijker dan een interface met veel tekst. In deze week was ik begonnen met het programmeren van de chatbot, Tristan was vooral bezig met de designs en de overzichtspagina. 
+***
+<br/><br/>
+ 
+
+## Week 3
+In deze week heb ik veel geprogrammeerd. Ik heb de oba API gebruikt om te kunnen zoeken naar boeken en films. Ik heb eerst ervoor gezorgd dat je eerst op de leeuw klikt, en dat je dan naar een nieuwe pagina wordt verwezen. Op die pagina hoorde je een Google translate stemmetje met 'waar ben je opzoek naar?'. De gebruiker ziet dan 2 knoppen, boeken en films plaatjes. Als je op 1 van de knoppen klikt, pak ik die value van die knop, bijvoorbeeld de gebruiker klikte op de boek knop en die knop had de value books. Vervolgens hoort de gebruiker 'Vertel me wat je leuk vindt', en dan moet de gebruiker iets zeggen bijvoorbeeld 'kikker'. Met Web Speech API heb ik ervoor gezorgd dat als de gebruiker wat zegt dat het een string wordt die ik dan net als de value van de button mee pak. Als de spraak gesopt is activeer ik een andere functie waarbij ik de button value, bijvoorbeeld books, en de tekst die ingesproken is, bijvoorbeeld kikker in de API call doe. Dan is keuze = books en uitkomst = kikker
+
+Bijvoorbeeld:
+```
+${ books }&authorization=${key}&refine=true&facet=type(${ kikker })&output=json
+````
+***
+<br/><br/>
